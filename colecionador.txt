@@ -1,0 +1,16 @@
+FR - moeda de 50,00 EUR: 10
+PT - moeda de 2,00 EUR: 11
+GR - 2022 - moeda de 2,00 EUR - 200 anos desde a primeira Constituicao grega: 2
+PT - 2022 - moeda de 2,00 EUR - Centenario da travessia aerea do oceano Atlantico Sul: 22
+ES - 2022 - moeda de 2,00 EUR - 5.o centenario da primeira viagem de circum navegacao da Terra: 10
+ES - 2022 - moeda de 2,00 EUR - Parque Nacional de Garajonay: 18
+FI - 2022 - moeda de 2,00 EUR - Investigacao sobre o clima na Finlandia; 27
+ES - 2017 - moeda de 2,00 EUR - Igrejas do Reino das Asturias: 4
+FI - 2017 - moeda de 2,00 EUR - Natureza na Finlandia: 17
+BE - 2014 - moeda de 2,00 EUR - Centenario do inicio da Grande Guerra: 6
+ES - 2014 - moeda de 2,00 EUR - Parque Guell: 5
+DE - moeda de 2,00 EUR: 12
+DE - moeda de 1,00 EUR: 9
+DE - moeda de 0,50 EUR: 50
+DE - moeda de 0,20 EUR: 120
+DE - moeda de 0,10 EUR: 12

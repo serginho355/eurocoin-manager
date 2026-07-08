@@ -1,0 +1,642 @@
+SCV - 2004 - moeda de 2,00 EUR - 75.o aniversario da fundacao do Estado da Cidade do Vaticano
+IT - 2004 - moeda de 2,00 EUR - 50 anos do Programa Alimentar Mundial
+SMR - 2004 - moeda de 2,00 EUR - Bartolomeo Borghesi
+FI - 2004 - moeda de 2,00 EUR - Alargamento da Uniao Europeia a dez novos Estados Membros
+LU - 2004 - moeda de 2,00 EUR - Efigie e monograma do Grão Duque Henri
+GR - 2004 - moeda de 2,00 EUR - Jogos Olimpicos de Atenas
+
+SCV - 2005 - moeda de 2,00 EUR - 20.a Jornada Mundial da Juventude
+SMR - 2005 - moeda de 2,00 EUR - Ano Internacional da Fisica
+IT - 2005 - moeda de 2,00 EUR - Primeiro aniversario da assinatura da Constituicao Europeia
+FI - 2005 - moeda de 2,00 EUR - 60 anos da criação da ONU e 50 anos da adesao da Finlandia a organização
+AT - 2005 - moeda de 2,00 EUR - 50.o aniversario do Tratado de Estado austriaco
+ES - 2005 - moeda de 2,00 EUR - 4.o centenario da primeira edicao do livro Dom Quixote de Miguel de Cervantes
+BE - 2005 - moeda de 2,00 EUR - Uniao Economica Belgo Luxemburguesa
+LU - 2005 - moeda de 2,00 EUR - 50.o aniversario do Grao Duque Henri, 5.o aniversario da sua ascensao ao trono e centenario da morte do Grao Duque Adolphe
+
+SCV - 2006 - moeda de 2,00 EUR - 5.o centenario da Guarda Suica Pontificia
+SMR - 2006 - moeda de 2,00 EUR - 500 anos da morte de Cristovao Colombo
+FI - 2006 - moeda de 2,00 EUR - 100.o aniversario do sufragio universal e igualitario
+BE - 2006 - moeda de 2,00 EUR - Atomium
+DE - 2006 - moeda de 2,00 EUR - Schleswig Holstein
+IT - 2006 - moeda de 2,00 EUR - XX Jogos Olimpicos de Inverno, Turim 2006
+LU - 2006 - moeda de 2,00 EUR - 25.o aniversario do Grao Duque Guillaume, herdeiro do trono
+
+FI - 2007 - moeda de 2,00 EUR - 90.o aniversario da independencia da Finlandia
+SMR - 2007 - moeda de 2,00 EUR - Bicentenario do nascimento de Giuseppe Garibaldi
+SCV - 2007 - moeda de 2,00 EUR - 80.o aniversario de Sua Santidade o Papa Bento XVI
+MC - 2007 - moeda de 2,00 EUR - 25.o aniversario da morte da Princesa Grace
+PT - 2007 - moeda de 2,00 EUR - Presidencia portuguesa da Uniao Europeia
+DE - 2007 - moeda de 2,00 EUR - Mecklenburg Vorpommern
+LU - 2007 - moeda de 2,00 EUR - Palacio Grao Ducal
+FR - 2007 - moeda de 1,00 EUR - Campeonato do Mundo de Rugby
+
+SCV - 2008 - moeda de 2,00 EUR - Ano Paulino
+FI - 2008 - moeda de 2,00 EUR - 60.o aniversArio da Declarcao Universal dos Direitos Humanos
+PT - 2008 - moeda de 2,00 EUR - 60.o aniversario da Declaracao Universal dos Direitos Humanos
+FR - 2008 - moeda de 2,00 EUR - Presidencia francesa do Conselho da Uniao Europeia no segundo semestre de 2008
+SI - 2008 - moeda de 2,00 EUR - 500 anos do nascimento de Primoz Trubar
+BE - 2008 - moeda de 2,00 EUR - 60.o aniversario da Declaracao Universal dos Direitos Humanos
+SMR - 2008 - moeda de 2,00 EUR - Ano Europeu do Dialogo Intercultural
+IT - 2008 - moeda de 2,00 EUR - 60.o aniversario da Declaracao Universal dos Direitos Humanos
+LU - 2008 - moeda de 2,00 EUR - Grao‑Duque Henri e o Chateau de Berg
+DE - 2008 - moeda de 2,00 EUR - Hamburgo
+NL - 2008 - moeda de 10,00 EUR - Ponte Movel de Moerdijk
+
+SK - 2009 - moeda de 2,00 EUR - 20.o aniversário do 17 de novembro de 1989 (Dia da Luta pela Liberdade e Democracia)
+FI - 2009 - moeda de 2,00 EUR - 200 anos da autonomia finlandesa e da Dieta de Porvoo
+SCV - 2009 - moeda de 2,00 EUR - Ano Internacional da Astronomia
+IT - 2009 - moeda de 2,00 EUR - Bicentenario do nascimento de Louis Braille
+BE - 2009 - moeda de 2,00 EUR - Bicentenario do nascimento de Louis Braille
+PT - 2009 - moeda de 2,00 EUR - 2.os Jogos da Lusofonia
+SMR - 2009 - moeda de 2,00 EUR - Ano Europeu da Criatividade e Inovacao
+DE - 2009 - moeda de 2,00 EUR - Saarland
+LU - 2009 - moeda de 2,00 EUR - Grao Duque Henri e Gra Duquesa Charlotte
+IT - 2009 - moeda de 5,00 EUR - Ano Internacional da Astronomia
+AT - 2009 - moeda de 10,00 EUR - Compositores Austriacos
+
+GR - 2010 - moeda de 2,00 EUR - 2500 anos da Batalha de Maratona
+SCV - 2010 - moeda de 2,00 EUR - Ano Sacerdotal
+FI - 2010 - moeda de 2,00 EUR - Decreto de 1860
+SMR - 2010 - moeda de 2,00 EUR - 500 anos da morte de Sandro Botticelli
+PT - 2010 - moeda de 2,00 EUR - Centenario da Republica Portuguesa
+FR - 2010 - moeda de 2,00 EUR - 70.o aniversario do Apelo de 18 de Junho
+BE - 2010 - moeda de 2,00 EUR - Presidencia belga do Conselho da Uniao Europeia em 2010
+SI - 2010 - moeda de 2,00 EUR - Bicentenario do Jardim Botanico de Liubliana
+ES - 2010 - moeda de 2,00 EUR - Centro historico de Cordova
+IT - 2010 - moeda de 2,00 EUR - Bicentenario do nascimento do Conde de Cavour
+LU - 2010 - moeda de 2,00 EUR - Brasao do Grao Duque
+DE - 2010 - moeda de 2,00 EUR - Bremen
+
+MT - 2011 - moeda de 2,00 EUR - Primeira eleicao de representantes em 1849
+SCV - 2011 - moeda de 2,00 EUR - 26.a Jornada Mundial da Juventude
+FI - 2011 - moeda de 2,00 EUR - Bicentenario do Suomen Pankki, Finlands Bank
+PT - 2011 - moeda de 2,00 EUR - 500 anos do nascimento de Fernao Mendes Pinto
+MC - 2011 - moeda de 2,00 EUR - Casamento do Principe Alberto e de Charlene
+FR - 2011 - moeda de 2,00 EUR - 30.o aniversario da Festa da Musica
+GR - 2011 - moeda de 2,00 EUR - Jogos Olimpicos Especiais Mundiais de Verao – Atenas 2011
+SMR - 2011 - moeda de 2,00 EUR - 500 anos do nascimento de Giorgio Vasari
+IT - 2011 - moeda de 2,00 EUR - 150.o aniversario da unificacao de Italia
+ES - 2011 - moeda de 2,00 EUR - Patio dos Leoes
+SI - 2011 - moeda de 2,00 EUR - 100 anos do nascimento de Franc Rozman Stane
+BE - 2011 - moeda de 2,00 EUR - Centenario do Dia Internacional da Mulher
+SK - 2011 - moeda de 2,00 EUR - 20.o aniversario da criacao do Grupo de Visegrad
+LU - 2011 - moeda de 2,00 EUR - 50.o aniversario da nomeação pela Gra Duquesa Charlotte do seu filho Jean como lieutenant representant
+NLD - 2011 - moeda de 2,00 EUR - 500 anos da publicacao do livro "Laus Stultitiae"
+DE - 2011 - moeda de 2,00 EUR - Nordrhein Westfalen
+IT - 2011 - moeda 5,00 EUR - 150.o Aniversario da Uniao da Italia
+ES - 2011 - moeda de 12,00 EUR - Patrimonio Mundial da UNESCO - Alhambra
+PT - 2011 - moeda de 7,50 EUR - 500 Anos do Nascimento de Fernao Mendes Pinto
+
+LU - 2012 - moeda de 2,00 EUR - Casamento do Principe Guillaume
+SCV - 2012 - moeda de 2,00 EUR - VII Encontro Mundial das Familias
+FI - 2012 - moeda de 2,00 EUR - 150 anos do nascimento da artista Helene Schjerfbeck
+MT - 2012 - moeda de 2,00 EUR - Representação maioritaria, 1887
+MC - 2012 - moeda de 2,00 EUR - 500 anos da fundacao do Estado soberano do Monaco por Lucien I Grimaldi
+FR - 2012 - moeda de 2,00 EUR - Centenario do nascimento do Abade Pierre
+PT - 2012 - moeda de 2,00 EUR - Guimaraes, Capital Europeia da Cultura
+BE - 2012 - moeda de 2,00 EUR - 75.o aniversario do Concurso Rainha Elisabeth
+IT - 2012 - moeda de 2,00 EUR - Centenario da morte de Giovanni Pascoli
+ES - 2012 - moeda de 2,00 EUR - Catedral de Burgos
+LU - 2012 - moeda de 2,00 EUR - Grao Duque Henri e Grao Duque Guillaume IV
+DE - 2012 - moeda de 2,00 EUR - Baviera
+DE - 2012 - moeda de 20,00 EUR - 250 Anos da Opera Estatal de Berlim
+ES - 2012 - moeda de 12,00 EUR - Patrimonio Mundial da UNESCO, Catedral de Burgos
+
+NLD - 2013 - moeda de 2,00 EUR - 200 anos do Reino dos Paises Baixos
+FI - 2013 - moeda de 2,00 EUR - 125.o aniversario do nascimento de F. E. Sillanpaa
+MT - 2013 - moeda de 2,00 EUR - Constituicao autonomica de 1921
+SCV - 2013 - moeda de 2,00 EUR - 28.a Jornada Mundial da Juventude
+GR - 2013 - moeda de 2,00 EUR - 100.o aniversario da uniao de Creta com a Grecia
+GR - 2013 - moeda de 2,00 EUR - 2400 anos da fundacao da Academia de Platao
+SMR - 2013 - moeda de 2,00 EUR - 500 anos da morte do pintor italiano Pinturicchio
+BE - 2013 - moeda de 2,00 EUR - Centenario da criacao do Instituto Real de Meteorologia
+FI - 2013 - moeda de 2,00 EUR - 150.o aniversario do Parlamento de 1863
+LU - 2013 - moeda de 2,00 EUR - Hino nacional do Grao Ducado do Luxemburgo
+SK - 2013 - moeda de 2,00 EUR - 1150 anos da missao de Constantino e Metodio a Grande Moravia
+MC - 2013 - moeda de 2,00 EUR - 20.o aniversario da adesao a ONU
+IT - 2013 - moeda de 2,00 EUR - 700.o aniversario do nascimento de Giovanni Boccaccio
+PT - 2013 - moeda de 2,00 EUR - 250.o aniversario da Torre dos Clerigos
+FR - 2013 - moeda de 2,00 EUR - 150.o aniversario do nascimento de Pierre de Coubertin
+SCV - 2013 - moeda de 2,00 EUR - Sede Vacante 2013
+IT - 2013 - moeda de 2,00 EUR - Bicentenario do nascimento de Giuseppe Verdi
+NLD - 2013 - moeda de 2,00 EUR - Anuncio da abdicacao de Sua Majestade a Rainha Beatriz
+DE - 2013 - moeda de 2,00 EUR - Baden Wurttemberg
+SI - 2013 - moeda de 2,00 EUR - 800 anos das primeiras visitas as Grutas de Postojna
+ES - 2013 - moeda de 2,00 EUR - Mosteiro de San Lorenzo de El Escorial
+FR - 2013 - moeda de 2,00 EUR - 50.o aniversario da assinatura do Tratado do Eliseu
+DE - 2013 - moeda de 2,00 EUR - 50.o aniversario da assinatura do Tratado do Eliseu
+NL - 2013 - moeda de 5,00 EUR - 200 Anos Reino dos Paises Baixos
+NL - 2013 - moeda de 5,00 EUR - Liberdade na Holanda
+
+ES - 2014 - moeda de 2,00 EUR - Mudança de chefe de Estado
+FR - 2014 - moeda de 2,00 EUR - Dia Mundial de Luta contra a SIDA
+FI - 2014 - moeda de 2,00 EUR - Centenario do nascimento do criador e desenhador de interiores Ilmari Tapiovaara
+SCV - 2014 - moeda de 2,00 EUR - 25.o aniversario da queda do Muro de Berlim
+SI - 2014 - moeda de 2,00 EUR - 600 anos da coroacao de Barbara Celjska
+LU - 2014 - moeda de 2,00 EUR - 50.o aniversario da subida ao trono do Grao Duque Jean
+PT - 2014 - moeda de 2,00 EUR - Ano Internacional da Agricultura Familiar
+MT - 2014 - moeda de 2,00 EUR - Independencia de Malta em 1964
+SMR - 2014 - moeda de 2,00 EUR - 90.o aniversario da morte de Giacomo Puccini
+BE - 2014 - moeda de 2,00 EUR - 150 anos da Cruz Vermelha belga
+GR - 2014 - moeda de 2,00 EUR - 150 anos da uniao das ilhas Jonicas com a Grecia
+GR - 2014 - moeda de 2,00 EUR - 400 anos da morte de Domenikos Theotokopoulos
+LT - 2014 - moeda de 2,00 EUR - Riga, Capital Europeia da Cultura 2014
+MT - 2014 - moeda de 2,00 EUR - Bicentenario da policia de Malta
+SMR - 2014 - moeda de 2,00 EUR - 500 anos da morte de Bramante Lazzari delle Penne di San Marino
+FI - 2014 - moeda de 2,00 EUR - Centenario do nascimento da escritora e artista Tove Jansson
+IT - 2014 - moeda de 2,00 EUR - Bicentenario da Arma dei Carabinieri
+IT - 2014 - moeda de 2,00 EUR - 450 anos do nascimento de Galileu Galilei
+FR - 2014 - moeda de 2,00 EUR - 70.o aniversario do desembarque na Normandia, em 6 de junho de 1944
+NLD - 2014 - moeda de 2,00 EUR - Abdicacao da Rainha Beatriz
+SK - 2014 - moeda de 2,00 EUR - 10.o aniversario da adesao da Republica Eslovaca a Uniao Europeia
+PT - 2014 - moeda de 2,00 EUR - 40.o aniversario da Revolucao de 25 de Abril
+BE - 2014 - moeda de 2,00 EUR - Centenario do inicio da Grande Guerra
+ES - 2014 - moeda de 2,00 EUR - Parque Guell
+AD - 2014 - moeda de 2,00 EUR - 20 anos no Conselho da Europa
+LU - 2014 - moeda de 2,00 EUR - 175.o aniversario da independencia do Grao‑Ducado do Luxemburgo
+DE - 2014 - moeda de 2,00 EUR - Niedersachsen
+BE - 2014 - moeda de 2,50 EUR - Centenario da Primeira Guerra Mundial
+BE - 2014 - moeda de 2,50 EUR - 150 Anos da Cruz Vermelha Belga
+FR - 2014 - moeda de 50,00 EUR - Centenario da Primeira Guerra Mundial
+GR - 2014 - moeda de 20,00 EUR - 150 Anos da Uniao das Ilhas Jonicas a Grecia
+
+GR - 2015 - moeda de 2,00 EUR - 75 anos de Spyros Louis
+PT- 2015 - moeda de 2,00 EUR - 500 anos do primeiro contacto de Portugal com Timor
+PT- 2015 - moeda de 2,00 EUR - 150.o aniversario da Cruz Vermelha Portuguesa
+ES - 2015 - moeda de 2,00 EUR - Grutas de Altamira
+FI - 2015 - moeda de 2,00 EUR - 150 anos do nascimento do artista Akseli Gallen‑Kallela
+FI - 2015 - moeda de 2,00 EUR - 150 anos do nascimento do compositor Jean Sibelius
+SK - 2015 - moeda de 2,00 EUR - 200 anos do nascimento de Ludovit Stur
+SI - 2015 - moeda de 2,00 EUR - Emona Liubliana
+LV - 2015 - moeda de 2,00 EUR - Natureza ameaçada, a cegonha preta
+LV - 2015 - moeda de 2,00 EUR - Presidencia leta do Conselho da Uniao Europeia
+LT - 2015 - moeda de 2,00 EUR - Lingua lituana
+MT - 2015 - moeda de 2,00 EUR - Republica de Malta 1974
+MT - 2015 - moeda de 2,00 EUR - Primeiro voo a partir de Malta
+DE - 2015 - moeda de 2,00 EUR - 25 anos da reunificacao alema
+DE - 2015 - moeda de 2,00 EUR - Hessen
+BE - 2015 - moeda de 2,00 EUR - Ano Europeu do Desenvolvimento
+FR - 2015 - moeda de 2,00 EUR - 225 anos da Festa da Federacao
+FR - 2015 - moeda de 2,00 EUR - Construcao da paz e da seguranca na Europa desde 1945
+IT - 2015 - moeda de 2,00 EUR - 750 anos do nascimento de Dante Alighieri
+IT - 2015 - moeda de 2,00 EUR - EXPO Milao 2015
+LU - 2015 - moeda de 2,00 EUR - 125.o aniversario da Dinastia de Nassau Weilbourg
+LU - 2015 - moeda de 2,00 EUR - 15.o aniversario da entronizacao do Grao‑Duque Henri
+SCV - 2015 - moeda de 2,00 EUR - 8.o Encontro Mundial das Familias
+SMR - 2015 - moeda de 2,00 EUR - 25.o aniversario da reunificacao da Alemanha
+SMR - 2015 - moeda de 2,00 EUR - 750 anos do nascimento de Dante Alighieri
+AD - 2015 - moeda de 2,00 EUR - 30 anos da fixacao da maioridade legal e da idade para a aquisicao de direitos politicos aos 18 anos para homens e mulheres
+AD - 2015 - moeda de 2,00 EUR - 25.o aniversario da assinatura do acordo aduaneiro com a Uniao Europeia
+MC - 2015 - moeda de 2,00 EUR - 800 anos da construcao do primeiro castelo no Rochedo do Monaco
+BE - 2015 - moeda de 12,50 EUR - 200 Anos do Reino Unido dos Paises Baixos
+
+IE - 2016 - moeda de 2,00 EUR - 100 anos desde a revolta da Pascoa de 1916 na Irlanda
+GR - 2016 - moeda de 2,00 EUR - 150 anos do incendio do Mosteiro de Arkadi
+GR - 2016 - moeda de 2,00 EUR - 120.o aniversario do nascimento de Dimitri Mitropoulos
+PT - 2016 - moeda de 2,00 EUR - 50.o aniversario da primeira ponte a unir as duas margens do rio Tejo
+PT - 2016 - moeda de 2,00 EUR - Participacao da equipa de Portugal nos Jogos Olimpicos, Rio 2016
+ES - 2016 - moeda de 2,00 EUR - Segovia
+AT - 2016 - moeda de 2,00 EUR - 200 anos do Oesterreichische Nationalbank
+FI - 2016 - moeda de 2,00 EUR - Centenario do nascimento do filosofo Georg Henrik von Wright
+FI - 2016 - moeda de 2,00 EUR - O escritor e letrista finlandes Eino Leino
+SK - 2016 - moeda de 2,00 EUR - Primeira Presidencia eslovaca do Conselho da Uniao Europeia
+SI - 2016 - moeda de 2,00 EUR - 25.o aniversario da independencia da Republica da Eslovenia
+EE - 2016 - moeda de 2,00 EUR - Centenario do nascimento do famoso grande mestre estonio de xadrez Paul Keres
+LV - 2016 - moeda de 2,00 EUR - Vidzeme
+LV - 2016 - moeda de 2,00 EUR - Atividade agricola da Letonia
+LT - 2016 - moeda de 2,00 EUR - Cultura baltica
+MT - 2016 - moeda de 2,00 EUR - Papel do Malta Community Chest Fund na sociedade
+MT - 2016 - moeda de 2,00 EUR - Templos Ggantija
+DE - 2016 - moeda de 2,00 EUR - Saxonia
+BE - 2016 - moeda de 2,00 EUR - Dia Internacional das Criancas Desaparecidas
+BE - 2016 - moeda de 2,00 EUR - Jogos Olimpicos
+FR - 2016 - moeda de 2,00 EUR - Francois Mitterrand
+FR - 2016 - moeda de 2,00 EUR - Campeonato da Europa, UEFA EURO 2016
+IT - 2016 - moeda de 2,00 EUR - 550.o aniversario da morte de Donatello
+IT - 2016 - moeda de 2,00 EUR - 2200 anos da morte de Tito Maccio Plauto
+LU - 2016 - moeda de 2,00 EUR - 50.o aniversario da Ponte Gra‑Duquesa Carlota
+SCV - 2016 - moeda de 2,00 EUR - Jubileu da Misericordia
+SCV - 2016 - moeda de 2,00 EUR - 200 anos da Guarda do Vaticano
+SMR - 2016 - moeda de 2,00 EUR - 400 anos da morte de William Shakespeare
+SMR - 2016 - moeda de 2,00 EUR - 550.o aniversario da morte de Donatello
+AD - 2016 - moeda de 2,00 EUR - 25.o aniversario da Radio e Televisao de Andorra
+AD - 2016 - moeda de 2,00 EUR - 150 anos da Nova Reforma de 1866
+MC - 2016 - moeda de 2,00 EUR - 150 anos da fundacao de Monte Carlo por Carlos III
+GR - 2016 - moeda de 10,00 EUR - 75.o Aniversario do Levante de Creta
+GR - 2016 - moeda de 5,00 EUR - Museu Nacional
+
+GR - 2017 - moeda de 2,00 EUR - 60 anos em memoria de Nikos Kazantzakis
+GR - 2017 - moeda de 2,00 EUR - Sitio arqueologico de Filipos
+PT - 2017 - moeda de 2,00 EUR - 150 anos do nascimento de Raul Brandao
+PT - 2017 - moeda de 2,00 EUR - 150 anos da Segurança Publica
+ES - 2017 - moeda de 2,00 EUR - Igrejas do Reino das Asturias
+FI - 2017 - moeda de 2,00 EUR - Natureza na Finlandia
+FI - 2017 - moeda de 2,00 EUR - Centenario da independencia da Finlandia
+CY - 2017 - moeda de 2,00 EUR - Pafos 2017, Capital Europeia da Cultura
+SK - 2017 - moeda de 2,00 EUR - 550 anos da Universidade Istropolitana
+SI - 2017 - moeda de 2,00 EUR - 10.o aniversario do euro na Eslovenia
+EE - 2017 - moeda de 2,00 EUR - Independencia da Estonia
+LV - 2017 - moeda de 2,00 EUR - Latgale
+LV - 2017 - moeda de 2,00 EUR - Kurzeme
+LT - 2017 - moeda de 2,00 EUR - Vilnius
+MT - 2017 - moeda de 2,00 EUR - Solidariedade e paz
+MT - 2017 - moeda de 2,00 EUR - Templos pre históricos malteses de Hagar Qim, Patrimonio Mundial da Unesco
+DE - 2017 - moeda de 2,00 EUR - Renania Palatinado
+BE - 2017 - moeda de 2,00 EUR - Bicentenario da Universidade de Gante
+BE - 2017 - moeda de 2,00 EUR - Bicentenario da Universidade de Liege
+FR - 2017 - moeda de 2,00 EUR - 25.o aniversario do laço cor de rosa, simbolo da luta contra o cancro da mama
+FR - 2017 - moeda de 2,00 EUR - Centenario de Auguste Rodin
+IT - 2017 - moeda de 2,00 EUR - 2 mil anos da morte de Titus Livius
+IT - 2017 - moeda de 2,00 EUR - 400.o aniversario da conclusao da Basilica de Sao Marcos em Veneza
+LU - 2017 - moeda de 2,00 EUR - 200.o aniversario do Grao Duque Guillaume III
+LU - 2017 - moeda de 2,00 EUR - 50 anos da constituicao da base de voluntariado do exercito do Luxemburgo
+SCV - 2017 - moeda de 2,00 EUR - Centenario das aparicoes de Fatima
+SCV - 2017 - moeda de 2,00 EUR - 1950 anos do martirio de Sao Pedro e Sao Paulo
+SMR - 2017 - moeda de 2,00 EUR - Ano Internacional do Turismo Sustentavel para o Desenvolvimento
+SMR - 2017 - moeda de 2,00 EUR - 750 anos do nascimento de Giotto
+AD - 2017 - moeda de 2,00 EUR - Andorra, O pais dos Pireneus
+AD - 2017 - moeda de 2,00 EUR - Centenario do hino nacional de Andorra
+MC - 2017 - moeda de 2,00 EUR - Carabineiros do Principe
+DE - 2017 - moeda de 5,00 EUR - Planetas do Sistema Solar
+FI - 2017 - moeda de 10,00 EUR - Centenario da Independencia da Finlandia
+
+GR - 2018 - moeda de 2,00 EUR - Kostis Palamas, 75 anos
+GR - 2018 - moeda de 2,00 EUR - 70 anos da uniao do Dodecaneso com a Grecia
+PT - 2018 - moeda de 2,00 EUR - 250 anos do Jardim Botanico da Ajuda
+PT - 2018 - moeda de 2,00 EUR - 250 anos da Imprensa Nacional
+ES - 2018 - moeda de 2,00 EUR - 50.o aniversario do Rei Filipe VI
+ES - 2018 - moeda de 2,00 EUR - Santiago
+AT - 2018 - moeda de 2,00 EUR - Centenario da Republica da Austria
+FI - 2018 - moeda de 2,00 EUR - Cultura da sauna finlandesa
+FI - 2018 - moeda de 2,00 EUR - Parque nacional finlandes de Koli
+SK - 2018 - moeda de 2,00 EUR - 25.o aniversario do estabelecimento da Republica Eslovaca
+SI - 2018 - moeda de 2,00 EUR - Dia Mundial das Abelhas na Eslovenia
+EE - 2018 - moeda de 2,00 EUR - Estabelecimento dos Estados da Estonia e da Letonia e o restabelecimento do Estado da Lituania
+EE - 2018 - moeda de 2,00 EUR - Centenario da independencia da Estonia
+LV - 2018 - moeda de 2,00 EUR - Zemgale
+LV - 2018 - moeda de 2,00 EUR - Estabelecimento dos Estados da Estonia e da Letonia e o restabelecimento do Estado da Lituania
+LT - 2018 - moeda de 2,00 EUR - Celebracao do canto e da danca da Lituania
+LT - 2018 - moeda de 2,00 EUR - Estabelecimento dos Estados da Estonia e da Letonia e o restabelecimento do Estado da Lituania
+MT - 2018 - moeda de 2,00 EUR - Patrimonio cultural
+MR - 2018 - moeda de 2,00 EUR - Templos de Mnajdra, Patrimonio Mundial da UNESCO
+DE - 2018 - moeda de 2,00 EUR - 100 anos do nascimento do grande estadista e chanceler alemao Helmut Schmidt
+DE - 2018 - moeda de 2,00 EUR - Berlim
+BE - 2018 - moeda de 2,00 EUR - 50.o aniversario do satelite ESRO 2B
+BE - 2018 - moeda de 2,00 EUR - 50.o aniversario dos acontecimentos de maio de 1968 na Belgica
+FR - 2018 - moeda de 2,00 EUR - Simone Veil
+IT - 2018 - moeda de 2,00 EUR - 60 anos da criacao do Ministerio da Saude italiano
+IT - 2018 - moeda de 2,00 EUR - 70.o aniversario da entrada em vigor da Constituicao italiana
+LU - 2018 - moeda de 2,00 EUR - 175.o aniversario da morte do Grao Duque Guillaume I
+LU - 2018 - moeda de 2,00 EUR - 150 anos da Constituição do Luxemburgo
+SCV - 2018 - moeda de 2,00 EUR - 50.o aniversario da morte do Padre Pio
+SCV - 2018 - moeda de 2,00 EUR - Ano Europeu do Património Cultural, Grupo de Laocoonte
+SMR - 2018 - moeda de 2,00 EUR - 420.o aniversario do nascimento de Gian Lorenzo Bernini
+SMR - 2018 - moeda de 2,00 EUR - 500.o aniversario do nascimento de Tintoretto
+AD - 2018 - moeda de 2,00 EUR - 70 anos da Declaracao Universal dos Direitos Humanos
+AD - 2018 - moeda de 2,00 EUR - 25.o aniversario da Constituicao de Andorra
+MC - 2018 - moeda de 2,00 EUR - Francois Joseph Bosio
+
+IE - 2019 - moeda de 2,00 EUR - Centenario do estabelecimento do Parlamento irlandes
+GR - 2019 - moeda de 2,00 EUR - 150 anos da morte de Andreas Kalvos
+GR - 2019 - moeda de 2,00 EUR - Centenario do nascimento de Manolis Andronicos
+PT - 2019 - moeda de 2,00 EUR - 600 anos da descoberta do arquipelago da Madeira
+PT - 2019 - moeda de 2,00 EUR - 500 anos da primeira viagem de circum navegacao
+ES - 2019 - moeda de 2,00 EUR - Cidade velha de Avila
+FI - 2019 - moeda de 2,00 EUR - Ato constitutivo da Finlandia
+SI - 2019 - moeda de 2,00 EUR - Centenario da fundacao da Universidade de Liubliana
+SI - 2019 - moeda de 2,00 EUR - 100 anos da morte de Milan Rastislav Stefanik
+EE - 2019 - moeda de 2,00 EUR - Centenario da Universidade de Tartu
+EE - 2019 - moeda de 2,00 EUR - 150.o aniversario da Celebracao do Canto
+LV - 2019 - moeda de 2,00 EUR - O nascer do sol
+LT - 2019 - moeda de 2,00 EUR - Sutartines
+LT - 2019 - moeda de 2,00 EUR - Samogicia
+MT - 2019 - moeda de 2,00 EUR - Natureza e ambiente
+MT - 2019 - moeda de 2,00 EUR - Templos pre historicos de Ta Hagrat
+DE - 2019 - moeda de 2,00 EUR - 30 anos da queda do Muro de Berlim
+DE - 2019 - moeda de 2,00 EUR - 70.o aniversario da fundacao do Bundesrat
+BE - 2019 - moeda de 2,00 EUR - 450 anos da morte de Pieter Bruegel, o Velho
+BE - 2019 - moeda de 2,00 EUR - 25.o aniversario do Instituto Monetario Europeu
+FR - 2019 - moeda de 2,00 EUR - 30 anos da queda do Muro de Berlim
+FR - 2019 - moeda de 2,00 EUR - 60.o aniversario de Asterix
+IT - 2019 - moeda de 2,00 EUR - 500 anos da morte de Leonardo da Vinci
+LU - 2019 - moeda de 2,00 EUR - Centenario do sufragio universal
+LU - 2019 - moeda de 2,00 EUR - Centenario da subida ao trono da Duquesa Charlotte
+SCV - 2019 - moeda de 2,00 EUR - Capela Sistina, conclusao dos trabalhos de restauro
+SCV - 2019 - moeda de 2,00 EUR - 90.o aniversario da fundacao do Estado da Cidade do Vaticano
+SMR - 2019 - moeda de 2,00 EUR - 550 anos da morte de Filippo Lippi
+SMR - 2019 - moeda de 2,00 EUR - 500 anos da morte de Leonardo da Vinci
+AD - 2019 - moeda de 2,00 EUR - 600 anos do Conselho da Terra
+AD - 2019 - moeda de 2,00 EUR - Finais da Taca do Mundo de Esqui de 2019
+MC - 2019 - moeda de 2,00 EUR - Bicentenario da subida ao trono do Principe Honore V
+PT - 2019 - moeda de 7,50 EUR - 600 anos da Descoberta da Madeira e Porto Santo
+
+GR - 2020 - moeda de 2,00 EUR - Centenario da uniao da Tracia com a Grecia
+GR - 2020 - moeda de 2,00 EUR - 2500 anos da Batalha de Termopilas
+PT - 2020 - moeda de 2,00 EUR - 730.o aniversario da Universidade de Coimbra
+PT - 2020 - moeda de 2,00 EUR - 75.o aniversario das Nacoes Unidas
+ES - 2020 - moeda de 2,00 EUR - Aragao e a arquitetura mudejar aragonesa
+FI - 2020 - moeda de 2,00 EUR - Centenario Vaino Linna
+FI - 2020 - moeda de 2,00 EUR - Centenario da Universidade de Turku
+CY - 2020 - moeda de 2,00 EUR - 30.o aniversario do Instituto de Neurologia e Genetica de Chipre
+SK - 2020 - moeda de 2,00 EUR - 20.o aniversario da adesao da Eslovaquia a Organizacao de Cooperacao e de Desenvolvimento Economicos
+SI - 2020 - moeda de 2,00 EUR - 500 anos do nascimento de Adam Bohoric
+EE - 2020 - moeda de 2,00 EUR - Bicentenario da descoberta da Antartida
+EE - 2020 - moeda de 2,00 EUR - Centenario do Tratado de Paz de Tartu
+LV - 2020 - moeda de 2,00 EUR - Ceramica da Latgalia
+LT - 2020 - moeda de 2,00 EUR - Patrimanio cultural da UNESCO, Kryziu Kalnas
+LT - 2020 - moeda de 2,00 EUR - Aukstaitija
+MT - 2020 - moeda de 2,00 EUR - Jogos de criancas
+MT - 2020 - moeda de 2,00 EUR - Templos pre historicos de Skorba
+DE - 2020 - moeda de 2,00 EUR - 50.o aniversario da genuflexao do chanceler Willy Brandt
+DE - 2020 - moeda de 2,00 EUR - Brandeburgo
+BE - 2020 - moeda de 2,00 EUR - Jan van Eyck
+BE - 2020 - moeda de 2,00 EUR - Ano Internacional da Fitossanidade 2020
+FR - 2020 - moeda de 2,00 EUR - Investigação medica
+FR - 2020 - moeda de 2,00 EUR - Charles de Gaulle
+IT - 2020 - moeda de 2,00 EUR - 80 anos da fundacao do Corpo Nazionale dei Vigili del Fuoco
+LU - 2020 - moeda de 2,00 EUR - Nascimento do Principe Charles
+LU - 2020 - moeda de 2,00 EUR - Bicentenario do nascimento do Principe Henri
+SCV - 2020 - moeda de 2,00 EUR - 500.o aniversario da morte de Rafael
+SCV - 2020 - moeda de 2,00 EUR - Centenario do nascimento do Papa Joao Paulo II
+SMR - 2020 - moeda de 2,00 EUR - 250 anos da morte de Giambattista Tiepolo
+SMR - 2020 - moeda de 2,00 EUR - 500 anos da morte de Rafael
+AD - 2020 - moeda de 2,00 EUR - Cinquentenario do sufragio universal para as mulheres
+AD - 2020 - moeda de 2,00 EUR - 27.a Cimeira Ibero Americana em Andorra
+MC - 2020 - moeda de 2,00 EUR - 300 anos do nascimento do Principe Honore III
+
+GR - 2021 - moeda de 2,00 EUR - Bicentenario da Revolucao Grega
+PT - 2021 - moeda de 2,00 EUR - Participacao de Portugal nos Jogos Olimpicos de Toquio de 2020
+PT - 2021 - moeda de 2,00 EUR - Presidencia portuguesa do Conselho da Uniao Europeia
+ES - 2021 - moeda de 2,00 EUR - Toledo
+FI - 2021 - moeda de 2,00 EUR - Centenario da autonomia das ilhas Aland
+FI - 2021 - moeda de 2,00 EUR - Jornalismo e comunicacao aberta em apoio da democracia finlandesa
+SK - 2021 - moeda de 2,00 EUR - Centenario do nascimento de Alexander Dubcek
+C - 2021 - moeda de 2,00 EUR - Bicentenario da fundacao do Museu Provincial de Carniola
+EE - 2021 - moeda de 2,00 EUR - O animal nacional estonio, o lobo
+EE - 2021 - moeda de 2,00 EUR - Povos fino ugricos
+LV - 2021 - moeda de 2,00 EUR - Centenario do reconhecimento internacional de jure da Letonia
+LT - 2021 - moeda de 2,00 EUR - Dzukija
+LT - 2021 - moeda de 2,00 EUR - Reserva da Biosfera de Zuvintas
+MT - 2021 - moeda de 2,00 EUR - Templos pre historicos malteses de Tarxien
+MT - 2021 - moeda de 2,00 EUR - Herois da pandemia
+DE - 2021 - moeda de 2,00 EUR - Saxonia Anhalt
+BE - 2021 - moeda de 2,00 EUR - 500.o aniversario da publicacao da portaria relativa ao segundo periodo de emissao de moedas durante o reinado de Carlos V
+BE - 2021 - moeda de 2,00 EUR - Centenario da constituicao da Uniao Economica Belgo Luxemburguesa
+FR - 2021 - moeda de 2,00 EUR - Jogos Olimpicos de Paris em 2024
+FR - 2021 - moeda de 2,00 EUR - UNICEF
+IT - 2021 - moeda de 2,00 EUR - 150 anos da proclamação de Roma como capital de Italia
+IT - 2021 - moeda de 2,00 EUR - Profissionais do setor da saude
+LU - 2021 - moeda de 2,00 EUR - 40.o aniversario do casamento do Duque Henri
+LU - 2021 - moeda de 2,00 EUR - 100.o aniversario do Duque Jean
+SCV - 2021 - moeda de 2,00 EUR - 700 anos da morte de Dante Alighieri
+SCV - 2021 - moeda de 2,00 EUR - 450 anos do nascimento de Caravaggio
+SMR - 2021 - moeda de 2,00 EUR - 550 anos do nascimento de Albrecht Durer
+SMR - 2021 - moeda de 2,00 EUR - 450 anos do nascimento de Caravaggio
+AD - 2021 - moeda de 2,00 EUR - Cuidemos dos nossos idosos
+AD - 2021 - moeda de 2,00 EUR - Nossa Senhora de Meritxell
+MC - 2021 - moeda de 2,00 EUR - 10.o aniversario do casamento do Principe Alberto II e da Princesa Charlene
+PT - 2021 - moeda de 5,00 EUR - Presidencia Portuguesa do Conselho da Uniao Europeia
+
+GR - 2022 - moeda de 2,00 EUR - 200 anos desde a primeira Constituicao grega
+PT - 2022 - moeda de 2,00 EUR - Centenario da travessia aerea do oceano Atlantico Sul
+ES - 2022 - moeda de 2,00 EUR - 5.o centenario da primeira viagem de circum navegacao da Terra
+ES - 2022 - moeda de 2,00 EUR - Parque Nacional de Garajonay
+FI - 2022 - moeda de 2,00 EUR - Investigacao sobre o clima na Finlandia
+FI - 2022 - moeda de 2,00 EUR - 100 anos da Companhia Nacional de Bailado da Finlandia
+SK - 2022 - moeda de 2,00 EUR - 300.o aniversario da construcao da primeira maquina a vapor atmosferica da Europa continental para drenagem de minas
+SI - 2022 - moeda de 2,00 EUR - 150.o aniversario do nascimento do arquiteto Joze Plecnik
+EE - 2022 - moeda de 2,00 EUR - Ucrania e Liberdade
+EE - 2022 - moeda de 2,00 EUR - 150 anos da fundacao da Sociedade de Literatura da Estonia
+LV - 2022 - moeda de 2,00 EUR - Centenario do Latvijas Banka
+LT - 2022 - moeda de 2,00 EUR - Regioes etnograficas lituanas
+LT - 2022 - moeda de 2,00 EUR - 100 anos de basquetebol na Lituania
+MT - 2022 - moeda de 2,00 EUR - 22.o aniversario da Resolucao 1325 do Conselho de Seguranca das Nacoes Unidas sobre as mulheres, a paz e a seguranca
+MT - 2022 - moeda de 2,00 EUR - UNESCO: Hal Saflieni Hypogeum
+DE - 2022 - moeda de 2,00 EUR - Turingia
+BE - 2022 - moeda de 2,00 EUR - Setor dos cuidados de saude
+FR - 2022 - moeda de 2,00 EUR - Jogos Olimpicos de 2024
+FR - 2022 - moeda de 2,00 EUR - 90.o aniversario do nascimento do presidente Jacques Chirac
+IT - 2022 - moeda de 2,00 EUR - 30.o aniversario da morte de Giovanni Falcone e Paolo Borsellino
+IR - 2022 - moeda de 2,00 EUR - 170 anos da fundacao da Policia Nacional italiana
+LU - 2022 - moeda de 2,00 EUR - 10.o aniversario do casamento do duque Guillaume e da duquesa Stephanie
+LU - 2022 - moeda de 2,00 EUR - 50.o aniversario da protecao juridica da bandeira do Luxemburgo
+SCV - 2022 - moeda de 2,00 EUR - 25.o aniversario da morte da madre Teresa de Calcuta
+SCV - 2022 - moeda de 2,00 EUR - 125.o aniversario do nascimento do Papa Paulo VI
+SMR - 2022 - moeda de 2,00 EUR - 530.o aniversario do desaparecimento de Piero della Francesca
+SMR - 2022 - moeda de 2,00 EUR - Bicentenario da morte de Antonio Canova
+AD - 2022 - moeda de 2,00 EUR - Lenda de Carlos Magno
+AD - 2022 - moeda de 2,00 EUR - 10 anos desde a entrada em vigor da Convencao Monetaria entre Andorra e a Uniao Europeia
+MC - 2022 - moeda de 2,00 EUR - 100.o aniversario da morte do principe Alberto I
+
+CY - 2023 - moeda de 2,00 EUR - 60.o aniversario do banco central de Chipre
+FI - 2023 - moeda de 2,00 EUR - Servicos sociais e de saude
+FI - 2023 - moeda de 2,00 EUR - Primeira Lei de conservacao da natureza da Finlandia
+HR - 2023 - moeda de 2,00 EUR - Introducao do euro na Croacia em 1 de janeiro de 2023
+IE - 2023 - moeda de 2,00 EUR - 50.o aniversario da adesao da Irlanda a UE
+GR - 2023 - moeda de 2,00 EUR - 100 anos do nascimento de Maria Callas
+GR - 2023 - moeda de 2,00 EUR - 150 anos do nascimento de Constantin Caratheodory
+EE - 2023 - moeda de 2,00 EUR - Ave nacional da Estonia, a andorinha das chamines
+SMR - 2023 - moeda de 2,00 EUR - 500 anos da morte de Luca Signorelli
+SMR - 2023 - moeda de 2,00 EUR - 500 anos da morte de Perugino
+FR - 2023 - moeda de 2,00 EUR - Campeonato do Mundo de Raguebi de 2023
+FR - 2023 - moeda de 2,00 EUR - Jogos Olimpicos de Paris em 2024
+MT - 2023 - moeda de 2,00 EUR - Chegada dos franceses a Malta em 1798
+MT - 2023 - moeda de 2,00 EUR - 550 anos do nascimento de Nicolau Copernico
+BE - 2023 - moeda de 2,00 EUR - Ano da Arte Nova
+ES - 2023 - moeda de 2,00 EUR - Presidencia espanhola do Conselho da Uniao Europeia
+ES - 2023 - moeda de 2,00 EUR - Caceres
+SCV - 2023 - moeda de 2,00 EUR - 5.o centenario da morte de Pietro Perugino
+SCV - 2023 - moeda de 2,00 EUR - 150 anos da morte de Alessandro Manzoni
+LT - 2023 - moeda de 2,00 EUR - Juntos com a Ucrania
+DE - 2023 - moeda de 2,00 EUR - 1275 anos do nascimento de Carlos Magno
+DE - 2023 - moeda de 2,00 EUR - Hamburgo
+SK - 2023 - moeda de 2,00 EUR - Centesimo aniversario da primeira transfusao de sangue na Eslovaquia
+LU - 2023 - moeda de 2,00 EUR - 175 anos do Parlamento do Luxemburgo
+LU - 2023 - moeda de 2,00 EUR - 25.o aniversario da entrada do duque Henri para o Comite Olimpico Internacional
+IT - 2023 - moeda de 2,00 EUR - Centenario da Forca Aerea
+IT - 2023 - moeda de 2,00 EUR - 150 anos da morte de Alessandro Manzoni
+
+PT - moeda de 2,00 EUR
+PT - moeda de 1,00 EUR
+PT - moeda de 0,50 EUR
+PT - moeda de 0,20 EUR
+PT - moeda de 0,10 EUR
+PT - moeda de 0,05 EUR
+PT - moeda de 0,02 EUR
+PT - moeda de 0,01 EUR
+
+ES - moeda de 2,00 EUR
+ES - moeda de 1,00 EUR
+ES - moeda de 0,50 EUR
+ES - moeda de 0,20 EUR
+ES - moeda de 0,10 EUR
+ES - moeda de 0,05 EUR
+ES - moeda de 0,02 EUR
+ES - moeda de 0,01 EUR
+
+FR - moeda de 2,00 EUR
+FR - moeda de 1,00 EUR
+FR - moeda de 0,50 EUR
+FR - moeda de 0,20 EUR
+FR - moeda de 0,10 EUR
+FR - moeda de 0,05 EUR
+FR - moeda de 0,02 EUR
+FR - moeda de 0,01 EUR
+
+DE - moeda de 2,00 EUR
+DE - moeda de 1,00 EUR
+DE - moeda de 0,50 EUR
+DE - moeda de 0,20 EUR
+DE - moeda de 0,10 EUR
+DE - moeda de 0,05 EUR
+DE - moeda de 0,02 EUR
+DE - moeda de 0,01 EUR
+
+IT - moeda de 2,00 EUR
+IT - moeda de 1,00 EUR
+IT - moeda de 0,50 EUR
+IT - moeda de 0,20 EUR
+IT - moeda de 0,10 EUR
+IT - moeda de 0,05 EUR
+IT - moeda de 0,02 EUR
+IT - moeda de 0,01 EUR
+
+LU - moeda de 2,00 EUR
+LU - moeda de 1,00 EUR
+LU - moeda de 0,50 EUR
+LU - moeda de 0,20 EUR
+LU - moeda de 0,10 EUR
+LU - moeda de 0,05 EUR
+LU - moeda de 0,02 EUR
+LU - moeda de 0,01 EUR
+
+SK - moeda de 2,00 EUR
+SK - moeda de 1,00 EUR
+SK - moeda de 0,50 EUR
+SK - moeda de 0,20 EUR
+SK - moeda de 0,10 EUR
+SK - moeda de 0,05 EUR
+SK - moeda de 0,02 EUR
+SK - moeda de 0,01 EUR
+
+LT - moeda de 2,00 EUR
+LT - moeda de 1,00 EUR
+LT - moeda de 0,50 EUR
+LT - moeda de 0,20 EUR
+LT - moeda de 0,10 EUR
+LT - moeda de 0,05 EUR
+LT - moeda de 0,02 EUR
+LT - moeda de 0,01 EUR
+
+BE - moeda de 2,00 EUR
+BE - moeda de 1,00 EUR
+BE - moeda de 0,50 EUR
+BE - moeda de 0,20 EUR
+BE - moeda de 0,10 EUR
+BE - moeda de 0,05 EUR
+BE - moeda de 0,02 EUR
+BE - moeda de 0,01 EUR
+
+MT - moeda de 2,00 EUR
+MT - moeda de 1,00 EUR
+MT - moeda de 0,50 EUR
+MT - moeda de 0,20 EUR
+MT - moeda de 0,10 EUR
+MT - moeda de 0,05 EUR
+MT - moeda de 0,02 EUR
+MT - moeda de 0,01 EUR
+
+SMR - moeda de 2,00 EUR
+SMR - moeda de 1,00 EUR
+SMR - moeda de 0,50 EUR
+SMR - moeda de 0,20 EUR
+SMR - moeda de 0,10 EUR
+SMR - moeda de 0,05 EUR
+SMR - moeda de 0,02 EUR
+SMR - moeda de 0,01 EUR
+
+EE - moeda de 2,00 EUR
+EE - moeda de 1,00 EUR
+EE - moeda de 0,50 EUR
+EE - moeda de 0,20 EUR
+EE - moeda de 0,10 EUR
+EE - moeda de 0,05 EUR
+EE - moeda de 0,02 EUR
+EE - moeda de 0,01 EUR
+
+GR - moeda de 2,00 EUR
+GR - moeda de 1,00 EUR
+GR - moeda de 0,50 EUR
+GR - moeda de 0,20 EUR
+GR - moeda de 0,10 EUR
+GR - moeda de 0,05 EUR
+GR - moeda de 0,02 EUR
+GR - moeda de 0,01 EUR
+
+IE - moeda de 2,00 EUR
+IE - moeda de 1,00 EUR
+IE - moeda de 0,50 EUR
+IE - moeda de 0,20 EUR
+IE - moeda de 0,10 EUR
+IE - moeda de 0,05 EUR
+IE - moeda de 0,02 EUR
+IE - moeda de 0,01 EUR
+
+HR - moeda de 2,00 EUR
+HR - moeda de 1,00 EUR
+HR - moeda de 0,50 EUR
+HR - moeda de 0,20 EUR
+HR - moeda de 0,10 EUR
+HR - moeda de 0,05 EUR
+HR - moeda de 0,02 EUR
+HR - moeda de 0,01 EUR
+
+FI - moeda de 2,00 EUR
+FI - moeda de 1,00 EUR
+FI - moeda de 0,50 EUR
+FI - moeda de 0,20 EUR
+FI - moeda de 0,10 EUR
+FI - moeda de 0,05 EUR
+FI - moeda de 0,02 EUR
+FI - moeda de 0,01 EUR
+
+CY - moeda de 2,00 EUR
+CY - moeda de 1,00 EUR
+CY - moeda de 0,50 EUR
+CY - moeda de 0,20 EUR
+CY - moeda de 0,10 EUR
+CY - moeda de 0,05 EUR
+CY - moeda de 0,02 EUR
+CY - moeda de 0,01 EUR
+
+MC - moeda de 2,00 EUR
+MC - moeda de 1,00 EUR
+MC - moeda de 0,50 EUR
+MC - moeda de 0,20 EUR
+MC - moeda de 0,10 EUR
+MC - moeda de 0,05 EUR
+MC - moeda de 0,02 EUR
+MC - moeda de 0,01 EUR
+
+AD - moeda de 2,00 EUR
+AD - moeda de 1,00 EUR
+AD - moeda de 0,50 EUR
+AD - moeda de 0,20 EUR
+AD - moeda de 0,10 EUR
+AD - moeda de 0,05 EUR
+AD - moeda de 0,02 EUR
+AD - moeda de 0,01 EUR
+
+SI - moeda de 2,00 EUR
+SI - moeda de 1,00 EUR
+SI - moeda de 0,50 EUR
+SI - moeda de 0,20 EUR
+SI - moeda de 0,10 EUR
+SI - moeda de 0,05 EUR
+SI - moeda de 0,02 EUR
+SI - moeda de 0,01 EUR
+
+
+
+AA - moeda de 1,00 EUR
